@@ -1,0 +1,24 @@
+:root{
+    --cor-fundo: #ffffff;
+    --cor-fundo2: #75d3ff;
+    --cor-forms: #57d8f8;
+    --cor-texto: #000000;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 5%;
+    color: var(--cor-texto);
+    background-color: var(--cor-fundo) ;
+   
+}
+
+main{
+    padding: 3%;
+    gap: 1%;
+    border-radius: 10%;
+    box-shadow: 10px 10px 15px ;
+    background-color : var(--cor-fundo) ;
+}
